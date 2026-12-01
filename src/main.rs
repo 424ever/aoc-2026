@@ -1,6 +1,7 @@
 use std::{env::args, error::Error, fmt::Display, fs};
 
-use crate::example::Example;
+use crate::{day1::Day1, example::Example};
+mod day1;
 mod example;
 
 trait Solution {
@@ -31,6 +32,7 @@ fn main() {
 
     match &day[..] {
         "example" => run::<Example>(input),
+        "day1" => run::<Day1>(input),
         _ => {
             eprintln!("unknown: {}", day);
         }
